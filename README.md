@@ -170,13 +170,12 @@ Authorization: Bearer <JWT>
 
 ## Screenshots
 
-No screenshots are currently present. These are proposed filenames for genuine screenshots to add later:
-
-- `CareerTrack/screenshots/dashboard.png`
-- `CareerTrack/screenshots/applications.png`
-- `CareerTrack/screenshots/application-form.png`
-
-No image links are included until the corresponding screenshots exist.
+![Screenshot 2026-12-19 154616](CareerTrack/screenshots/Screenshot%202026-12-19%20154616.png)
+![Screenshot 2026-12-19 154914](CareerTrack/screenshots/Screenshot%202026-12-19%20154914.png)
+![Screenshot 2026-12-19 155114](CareerTrack/screenshots/Screenshot%202026-12-19%20155114.png)
+![Screenshot 2026-12-19 155131](CareerTrack/screenshots/Screenshot%202026-12-19%20155131.png)
+![Screenshot 2026-12-19 155203](CareerTrack/screenshots/Screenshot%202026-12-19%20155203.png)
+![Screenshot 2026-12-19 155226](CareerTrack/screenshots/Screenshot%202026-12-19%20155226.png)
 
 ## Testing and Verification
 
