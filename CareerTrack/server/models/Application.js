@@ -11,7 +11,18 @@ const applicationSchema = new mongoose.Schema(
       enum: ["Applied", "Shortlisted", "Interview", "Selected", "Rejected"],
       default: "Applied"
     },
-    appliedDate: { type: Date, default: Date.now },
+    appliedDate: {
+      type: Date,
+      required: [true, "Applied date is required."],
+      default: Date.now,
+      validate: {
+        validator(value) {
+          if (!(value instanceof Date) || Number.isNaN(value.getTime())) return false;
+          return value.toISOString().slice(0, 10) <= new Date().toISOString().slice(0, 10);
+        },
+        message: "Applied date cannot be a future date."
+      }
+    },
     jobUrl: { type: String, trim: true, default: "" },
     notes: { type: String, trim: true, maxlength: 1000, default: "" }
   },
